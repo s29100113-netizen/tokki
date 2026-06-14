@@ -1,0 +1,603 @@
+<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Tokki ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ffe4ef,#fff6fb,#fff7df);
+overflow-x:hidden;
+color:#444;
+}
+
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+.hidden{
+display:none;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.hero-image img{
+width:320px;
+max-width:90%;
+animation:float 3s ease-in-out infinite;
+filter:drop-shadow(0 10px 20px rgba(0,0,0,.15));
+}
+
+.hero h1{
+font-size:3.5rem;
+color:#ff4f8b;
+margin-top:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:20px auto;
+font-size:1.1rem;
+}
+
+.banner{
+background:#ff4f8b;
+color:white;
+padding:12px 28px;
+border-radius:50px;
+font-weight:600;
+margin-top:15px;
+}
+
+.btn{
+padding:14px 32px;
+border:none;
+border-radius:50px;
+background:#ff4f8b;
+color:white;
+cursor:pointer;
+font-size:1rem;
+transition:.3s;
+box-shadow:0 8px 20px rgba(255,79,139,.3);
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.surprise-image img{
+width:260px;
+max-width:90%;
+}
+
+.gift-box{
+font-size:120px;
+cursor:pointer;
+animation:shake 2s infinite;
+}
+
+.cake-image img{
+width:300px;
+max-width:90%;
+}
+
+.wish-card{
+background:white;
+max-width:850px;
+margin:auto;
+padding:35px;
+border-radius:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+line-height:1.9;
+}
+
+.cute-gallery{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.cute-gallery img{
+width:90px;
+height:90px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.gifts{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.gift{
+background:white;
+width:320px;
+padding:25px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.gift-content{
+display:none;
+margin-top:20px;
+}
+
+.sweet-gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+margin-top:20px;
+}
+
+.sweet-gallery img{
+width:100%;
+height:130px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.final{
+background:linear-gradient(135deg,#ff8fbc,#ffb7d6);
+color:white;
+}
+
+.final h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.floating-heart{
+position:fixed;
+bottom:-50px;
+font-size:24px;
+pointer-events:none;
+animation:floatUp 8s linear forwards;
+z-index:999;
+}
+
+.confetti{
+position:fixed;
+font-size:30px;
+pointer-events:none;
+animation:fall 3s linear forwards;
+z-index:999;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-12px);
+}
+}
+
+@keyframes shake{
+25%{transform:rotate(5deg);}
+75%{transform:rotate(-5deg);}
+}
+
+@keyframes floatUp{
+to{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes fall{
+to{
+transform:translateY(400px) rotate(360deg);
+opacity:0;
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.4rem;
+}
+
+.hero-image img{
+width:240px;
+}
+
+.surprise-image img{
+width:220px;
+}
+
+.cake-image img{
+width:220px;
+}
+
+.cute-gallery img{
+width:70px;
+height:70px;
+}
+
+.final h1{
+font-size:2.4rem;
+}
+
+.gift{
+width:100%;
+max-width:350px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-image">
+<img src="teddy-gift.jpg" alt="Birthday Teddy">
+</div>
+
+<div class="banner">
+🎉 Happy Birthday Tokki 🎉
+</div>
+
+<h1>Happy Birthday Tokki ❤️</h1>
+
+<p>
+A magical birthday surprise made with love by Aki 🧸💕
+</p>
+
+<button class="btn" onclick="showSurprise()">
+Open Your Surprise 🎁
+</button>
+
+</section>
+
+<!-- SURPRISE -->
+
+<section id="surprise" class="hidden">
+
+<div class="surprise-image">
+<img src="teddy-flower.jpg" alt="Teddy Gift">
+</div>
+
+<h2>I Have Something For You 💝</h2>
+
+<br>
+
+<div class="gift-box" onclick="openGiftBox()">
+🎁
+</div>
+
+<p>Tap the gift box to reveal your surprise ✨</p>
+
+</section>
+
+<!-- CAKE -->
+
+<section id="cakeSection" class="hidden">
+
+<div class="cake-image">
+<img src="birthday-cake.jpg" alt="Birthday Cake">
+</div>
+
+<h2>Make A Wish Tokki ✨</h2>
+
+<br>
+
+<button class="btn" onclick="blowCandles()">
+💨 Blow The Candles
+</button>
+
+</section>
+
+<!-- WISH -->
+
+<section id="wishSection" class="hidden">
+
+<div class="wish-card">
+
+<h2>💌 Birthday Message</h2>
+
+<p>
+
+Happy Birthday, My Sweet Tokki ❤️
+
+<br><br>
+
+Today is your special day and I hope it brings you endless happiness,
+beautiful moments and all the love your heart deserves.
+
+<br><br>
+
+You make the world brighter with your smile and warmer with your kindness.
+
+<br><br>
+
+May your dreams come true,
+may your heart always stay full of joy,
+and may every day ahead bring beautiful memories.
+
+<br><br>
+
+Thank you for being someone so precious.
+
+<br><br>
+
+Happy Birthday Tokki 🧸🌹💕
+
+<br><br>
+
+With all my love,
+
+<br>
+
+<strong>Aki ❤️</strong>
+
+</p>
+
+<div class="cute-gallery">
+
+<img src="heart.png.jpg" alt="">
+<img src="bow.png.jpg" alt="">
+<img src="balloon.png.jpg" alt="">
+<img src="teddy-love.png.jpg" alt="">
+<img src="cake.jpg" alt="">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GIFTS -->
+
+<section id="giftSection" class="hidden">
+
+<h2>🎁 Choose Your Gifts</h2>
+
+<div class="gifts">
+
+<!-- MUSIC -->
+
+<div class="gift">
+
+<button class="btn" onclick="toggleGift('musicGift')">
+🎵 Music Gift
+</button>
+
+<div id="musicGift" class="gift-content">
+
+<h3>Perfect – Ed Sheeran ❤️</h3>
+
+<audio controls style="width:100%;margin-top:10px;">
+<source src="perfect.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<p style="margin-top:15px;">
+This song reminds me of you, Tokki ❤️
+</p>
+
+</div>
+
+</div>
+
+<!-- LOVE NOTE -->
+
+<div class="gift">
+
+<button class="btn" onclick="toggleGift('loveGift')">
+💌 Love Note
+</button>
+
+<div id="loveGift" class="gift-content">
+
+<p>
+
+My Dearest Tokki,
+
+<br><br>
+
+You make ordinary days feel special.
+Your smile brightens everything.
+
+<br><br>
+
+Never forget how loved and special you are.
+
+<br><br>
+
+Happy Birthday ❤️
+
+<br><br>
+
+Love,
+
+<br>
+
+Aki 💕
+
+</p>
+
+</div>
+
+</div>
+
+<!-- SWEETS -->
+
+<div class="gift">
+
+<button class="btn" onclick="toggleGift('sweetGift')">
+🍰 Sweet Treats
+</button>
+
+<div id="sweetGift" class="gift-content">
+
+<div class="sweet-gallery">
+
+<img src="chocolate.jpg" alt="">
+<img src="strawberry-cake.jpg.jpg" alt="">
+<img src="cupcake.png.jpg" alt="">
+<img src="donut.jpg.jpg" alt="">
+
+</div>
+
+<p style="margin-top:15px;">
+Life is sweeter because of you ❤️
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section id="finalSection" class="hidden final">
+
+<h1>🎉 HAPPY BIRTHDAY TOKKI 🎉</h1>
+
+<h2>🧸 ❤️ 🎂 🎈 ✨ 🌹 💕</h2>
+
+<br>
+
+<p>
+May your year be filled with happiness,
+love, laughter and beautiful memories.
+</p>
+
+<br>
+
+<h3>Forever cheering for your happiness ❤️</h3>
+
+<h2>— Aki 🧸💕</h2>
+
+</section>
+
+<script>
+
+function showSurprise(){
+document.getElementById("surprise").classList.remove("hidden");
+document.getElementById("surprise").scrollIntoView({
+behavior:"smooth"
+});
+}
+
+function openGiftBox(){
+
+createConfetti();
+
+document.getElementById("cakeSection").classList.remove("hidden");
+
+document.getElementById("cakeSection").scrollIntoView({
+behavior:"smooth"
+});
+}
+
+function blowCandles(){
+
+alert("✨ Your wish has been sent to the stars ✨");
+
+document.getElementById("wishSection").classList.remove("hidden");
+document.getElementById("giftSection").classList.remove("hidden");
+document.getElementById("finalSection").classList.remove("hidden");
+
+document.getElementById("wishSection").scrollIntoView({
+behavior:"smooth"
+});
+
+createConfetti();
+}
+
+function toggleGift(id){
+
+let element=document.getElementById(id);
+
+if(element.style.display==="block"){
+
+element.style.display="none";
+}else{
+element.style.display="block";
+}
+
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="floating-heart";
+
+const hearts=["❤️","💕","💖","💗"];
+
+heart.innerHTML=
+hearts[Math.floor(Math.random()*hearts.length)];
+
+heart.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(createHeart,700);
+
+function createConfetti(){
+
+const icons=["🎉","✨","💖","🌸","🎊"];
+
+for(let i=0;i<50;i++){
+
+const conf=document.createElement("div");
+
+conf.className="confetti";
+
+conf.innerHTML=
+icons[Math.floor(Math.random()*icons.length)];
+
+conf.style.left=Math.random()*100+"vw";
+conf.style.top=(Math.random()*20)+"vh";
+
+document.body.appendChild(conf);
+
+setTimeout(()=>{
+conf.remove();
+},3000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
+```
